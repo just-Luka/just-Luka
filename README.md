@@ -1,10 +1,10 @@
 Hello! I am Luka ![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif)
 =============================================================================================================================================
 
-Fullstack developer | Collaborator | Fintech
+Fullstack | Ai Research | DevOps | Fintech
 ----------------------------------------------------
 
-Starting with competitive programming, I quickly transitioned into business and gained experience with high load pro enterprise applications.
+Starting with competitive programming in 2017, I quickly transitioned into business and gained experience with high load pro enterprise applications.
 
 
  - 🌍 I'm based in Georgia
