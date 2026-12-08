@@ -1,6 +1,6 @@
 # Hey, I'm Luka ![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif)
 
-Full-stack engineer focused on FX/CFD and fintech. I build the regulated side of trading platforms (client onboarding, KYC/IDV, multi-licence rollouts, payments) and open-source the trading maths behind them. Building software since 2017.
+Full-stack engineer in FX/CFD and fintech. I work across the whole trading platform: client web and mobile apps, onboarding and KYC, payments, partner integrations and back-office tools. I also publish open-source libraries for trading maths and market analysis. Building software since 2017.
 
 - 🌍 Based in Tbilisi, Georgia
 - 💼 Open to Remote / B2B
