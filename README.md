@@ -3,7 +3,6 @@
 Full-stack engineer in FX/CFD and fintech. I work across the whole trading platform: client web and mobile apps, onboarding and KYC, payments, partner integrations and back-office tools. I also publish open-source libraries for trading maths and market analysis. Building software since 2017.
 
 - 🌍 Based in Tbilisi, Georgia
-- 💼 Open to Remote / B2B
 - 💬 English · German · Russian · Georgian
 - 🌐 [devluka.com](https://devluka.com)
 - 📫 [info.tsiklauri@gmail.com](mailto:info.tsiklauri@gmail.com)
@@ -27,6 +26,10 @@ Zero-dependency TypeScript toolkit for market analysis: technical indicators (RS
 ```sh
 npm install market-ta-toolkit
 ```
+
+### [ctrader-one-api](https://github.com/just-Luka/ctrader-one-api)
+
+Zero-dependency TypeScript client for the cTrader Open API: authenticate, read accounts, stream quotes and place orders over JSON WebSocket. Not yet on npm.
 
 ### [php-tron](https://github.com/just-Luka/php-tron)
 
